@@ -15,7 +15,7 @@ pydantic-settings>=2.0
 python-dotenv>=1.0
 
 # Task scheduler
-apscheduler>=3.10
+apscheduler>=3.11.3
 
 # HTTP
 httpx>=0.27
