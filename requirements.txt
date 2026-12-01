@@ -12,7 +12,7 @@ aiosqlite>=0.19
 # Config
 pydantic>=2.5
 pydantic-settings>=2.0
-python-dotenv>=1.0
+python-dotenv>=1.2.4
 
 # Task scheduler
 apscheduler>=3.10
